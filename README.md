@@ -8,7 +8,7 @@ I believe good software isn't just about how it looks — it's about how well it
 
 ---
 
-### 🛠 Tech Stack
+###  Tech Stack
 
 **Languages**  
 JavaScript (ES6+), C#, HTML5, CSS3
@@ -21,17 +21,17 @@ Git, GitHub, VS Code, Figma
 
 ---
 
-### 🚀 Featured Project
+### Featured Project
 
 **[BinWise](https://bin-wise-recycle.vercel.app/)** — AI-Powered Recycling Management Platform
 
 A platform that combines AI-powered waste classification with a recycling management system, helping users identify waste, earn rewards, and locate recycling points.
 
-🏆 Best Mega Project & Best Project — DEPI Graduation Project
+ Best Mega Project & Best Project — DEPI Graduation Project
 
 ---
 
-### 📫 Connect With Me
+###  Connect With Me
 
 - Portfolio: [My Portfolio](https://rudaina-aly-portfolio-c343.vercel.app/)
 - LinkedIn: [Connect with me]( https://www.linkedin.com/in/rudaina-aly-6a3879312?utm_source=share_via&utm_content=profile&utm_medium=member_android)
